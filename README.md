@@ -113,7 +113,8 @@ Action inputs, all optional:
 The Action wraps the same CLI, which also runs locally:
 
 ```bash
-uvx --from git+https://github.com/gazi04/schemaGuard schemaguard check --base main
+uvx --from schemaguard-ci schemaguard check --base main
+# or: pip install schemaguard-ci
 ```
 
 | Command | What it does |
